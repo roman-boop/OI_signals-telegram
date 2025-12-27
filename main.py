@@ -26,8 +26,8 @@ users = load_users()
 
 BINANCE_FAPI_URL = "https://fapi.binance.com"
 
-TELEGRAM_TOKEN = "8337690418:AAHBm2TCa6NIlioKf18iYzJbo7nJ61Vf5dg"
-TELEGRAM_CHAT_ID = "949808523"
+TELEGRAM_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
 
 CHECK_INTERVAL_MIN = 1
 
@@ -244,4 +244,5 @@ def main():
 
 if __name__ == "__main__":
     from datetime import timedelta
+
     main()
